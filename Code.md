@@ -19,6 +19,7 @@ dependencies {
 
 // handle shading of dependencies
 ```
+
 ### Maven
 ```
 <repositories>
@@ -65,6 +66,7 @@ public void example(Player player) {
     player.sendMessage(example2);
 }
 ```
+
 ### Writing/Serialization
 MarkupSpecs can also be used to write TextMU strings from Text objects.  
 The same color/style/action rules are applied by the Spec when writing the TextMU string as they are when rendering
@@ -78,6 +80,7 @@ public void example(Text text, MarkupSpec spec) {
     System.out.println(example0);
 }
 ```
+
 ### Custom Permissions
 You may wish to define your own set of permission nodes to suit your plugin's namespace. This can be done via the MarkupPerms class. Firstly, build a new MarkupPerms object using the MarkupPerms.Builder, and specify your permission nodes before building.
 
@@ -95,3 +98,6 @@ public void example(Subject subject) {
     MarkupSpec spec = perms.createSpec(subject);
 }
 ```
+
+### Templating
+See [this page](https://github.com/dags-/TextMU/wiki/Templating) on templating.

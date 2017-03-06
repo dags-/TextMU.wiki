@@ -1,4 +1,3 @@
-## Development
 ### Rendering/Deserialization
 To parse TextMU strings you must obtain a MarkupSpec object.  
 The MarkupSpec controls which features (colors, styles & actions) will be rendered in the output Text object.  

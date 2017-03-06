@@ -1,4 +1,3 @@
-## Notation
 The notation takes inspiration from the Markdown link format.  
 A typical TextMU string looks like the following:
 

@@ -78,28 +78,20 @@ public void example(Text text, MarkupSpec spec) {
     System.out.println(example0);
 }
 ```
-### Templating
-TextMU implements a basic templating system that allows you to define preset TextMU strings containing named
- variables which get replaced by the arguments you provide each time you render the string to a Text object.
- 
-Variables are defined by encapsulating the variable name inside braces: `{my_variable}`  
-Templates are created using the MarkupSpec object:
+### Custom Permissions
+You may wish to define your own set of permission nodes to suit your plugin's namespace. This can be done via the MarkupPerms class. Firstly, build a new MarkupPerms object using the MarkupPerms.Builder, and specify your permission nodes before building.
 
-``` java
-MarkupTemplate template = spec.template("[red](Some variable = {my_variable})";
+You can then use the MarkupPerms class to create new MarkupSpec for Subjects via the `MarkupPerms.createSpec` method:
+```java
+public void example(Subject subject) {
+    // You'd probably want to keep a field reference of this in practice
+    MarkupPerms perms = MarkupPerms.builder()
+        .colorRoot("myplugin.markup.color") // the name of the color is appended, eg 'myplugin.markup.color.red'
+        .styleRoot("myplugin.markup.style") // the name of the style is appended, eg 'myplugin.markup.style.bold'
+        .insertText("myplugin.markup.text.insert")
+        .showText("myplugin.markup.text.show")
+        .build();
+
+    MarkupSpec spec = perms.createSpec(subject);
+}
 ```
-
-To use the template, arguments are provided via the chaining method `.with("<variable_name>", <variable_value>)`  
-For example:
-
-``` java
-MarkupTemplate template = spec.template("[red](Some variable = {my_variable})";
-Text text = template.with("my_variable", 12345).render();
-// Produces 'Some variable = 12345' in red text
-```
-
-Templates themselves can be provided as named arguments and called within other templates. Template variables are
- defined by prefixing a colon (`:`) to the variable name: `{:my_template_variable}`.  
-This template will inherit the same set of arguments provided to the parent template during the render method.
-
-A specific argument can be passed to the template by stating it's name _before_ the template definition: `{variable:template}`.

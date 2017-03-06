@@ -100,4 +100,4 @@ public void example(Subject subject) {
 ```
 
 ### Templating
-See [this page](https://github.com/dags-/TextMU/wiki/Templating) on templating.
+See [this page](https://github.com/dags-/TextMU/wiki/Templates) on templating.

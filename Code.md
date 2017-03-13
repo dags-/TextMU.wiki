@@ -1,4 +1,4 @@
-## Depending on TextMU
+## Dependency Management
 See releases for the [latest version](https://github.com/dags-/TextMU/releases/latest).
 
 ### Gradle

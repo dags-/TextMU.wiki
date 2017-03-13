@@ -17,8 +17,8 @@ Parameter | Description | Example
 color | represented by the [color name or formatting code](http://minecraft.gamepedia.com/Formatting_codes) | `green` or `a`
 style | represented by the [style name or formatting code](http://minecraft.gamepedia.com/Formatting_codes) | `bold` or `l`
 show text | represented by a Markup statement | `[yellow](hover text!)`
-suggest command | represented by a string starting with a single forward-slash | `/command`
-run command | represented by a string starting with two forward-slashes | `//command arg`
+suggest command | represented by a string starting with `./` | `./command`
+run command | represented by a string starting with a forward-slash | `/command arg`
 open url | represented by a url | `https://address.com`
 insert text | represented by any other plain text string | `some plain text`
 

@@ -1,7 +1,7 @@
 The notation takes inspiration from the Markdown link format.  
 A typical TextMU string looks like the following:
 
-`[arguments...](content)`
+`[parameters...](content)`
 
 <sub>_Unlike Markdown links, the visible portion is placed on the right-hand side of the statement, within the parentheses
  `(..)`._</sub>

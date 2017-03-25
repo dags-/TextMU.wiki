@@ -33,13 +33,13 @@ A separator String can be inserted between each child by providing a third param
 private static void templates(CommandSource source, List<String> list, Map<Object, Object> map) {
     MarkupSpec spec = MarkupSpec.create();
     
-    // Create a template that passes the elements of a list to a second template which defines how they be formatted
+    // Create a template that passes the elements of a list to a second template which defines how they are formatted
     MarkupTemplate listTemplate = spec.template("Example #1: [green](List: {list:element:, })");
     MarkupTemplate elementFormat = spec.template("[blue]({.})");
     Text text1 = listTemplate.with("element", elementFormat).with("list", list).render();
     source.sendMessage(text1);
     
-    // Create a template that passes the key/value pairs of a map to a second template that defines how they be formatted
+    // Create a template that passes the key/value pairs of a map to a second template that defines how they are formatted
     MarkupTemplate mapTemplate = spec.template("Example #2: [red](Map: {map:entry:; }");
     MarkupTemplate entryFormat = spec.template("[yellow]({.key}={.value})");
     Text text2 = mapTemplate.with("entry", entryFormat).with("map", map).render();

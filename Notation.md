@@ -29,8 +29,8 @@ Notation characters (such as an open bracket '[') should be back-slash escaped `
  to tell the parser to render it as normal text rather than to interpret as part of a statement.
 
 ### Nested Statements
-A statement can be used as a parameter or as the content of a parent statement.
-When used as a parameter, the nested statement acts as 'hover-able' text.
+A statement can be used as a parameter or as the content of a parent statement.  
+When used as a parameter, the nested statement acts as 'hover-able' text.  
 When used as content, the parameters of the nested statement override those of the parent.
 
 ## Examples

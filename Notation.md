@@ -5,7 +5,7 @@ A typical TextMU statement takes the following form: `[parameters...](content)`
  `(..)`._</sub>
 
 ### Parameters:
-Parameters represent the Colors, Styles, Actions that you want the 'content' text to have, and are separated by commas.
+Parameters are a list of comma-separated  Colors, Styles, Actions that you want the 'content' text to have when interacted with.
 Notation characters used in a parameter (such as an open bracket '[') should be back-slash escaped `\[`, or encapsulated
  within [backticks](http://superuser.com/questions/254076/how-do-i-type-the-tick-and-backtick-characters-on-windows)
   `` ` `` to tell the parser to render it as normal text rather than to interpret as part of a statement.

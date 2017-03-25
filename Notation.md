@@ -24,10 +24,14 @@ insert text | represented by any other plain text string | `some plain text`
 
 ### Content
 The content is the visible text to which color, style, and action arguments will be applied.  
-Content can include nested statements that have different arguments applied to them than the surrounding text.  
 Notation characters (such as an open bracket '[') should be back-slash escaped `\[`, or encapsulated within
  [backticks](http://superuser.com/questions/254076/how-do-i-type-the-tick-and-backtick-characters-on-windows) `` ` ``
  to tell the parser to render it as normal text rather than to interpret as part of a statement.
+
+### Nested Statements
+A statement can be used as a parameter and/or content to provide richer formatting to it's parent statement.
+When used as a parameter, the nested statement acts as 'hover-able' text.
+When used as content, the parameters of the nested statement override any of those of the parent.
 
 ## Examples
 Examples |

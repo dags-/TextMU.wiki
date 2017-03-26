@@ -12,9 +12,7 @@ repositories {
 
 dependencies {
     ...
-    compile ('com.github.dags-:TextMU:{insert_version}') {
-        exclude module: 'spongeapi'
-    }
+    compile 'com.github.dags-:TextMU:{insert_version}'
 }
 
 // handle shading of dependencies
